@@ -178,3 +178,5 @@ Trước giao: lập danh sách mọi lỗi Linh đã báo trong bài + bài tr�
 - Kiểm tra chính tả mọi text trước giao/đăng: bìa, subtitle, caption, tiêu đề, mô tả — OCR + xem crop chữ, đối chiếu tên bài/lyric từng dấu (vd Bóng không phải Bớng, Vong không phải Vông). Sai một dấu là fail QA (Linh 29/12).
 - Khung cảnh quanh mộ đồng nhất mọi cảnh (Linh 29/12 Mộng Tàn Bên Mộ Cố Nhân): cùng nấm mồ/bia đá/cây hoa cạnh mộ/đồi cỏ/đường, chỉ đổi góc máy/thời điểm sáng; hoa rơi phải có cây hoa rõ ràng cạnh mộ làm nguồn cánh rơi khớp màu.
 - Hoa rơi phân bố khắp chiều ngang khung hình, thưa rõ hình cỡ role model, gió đưa ngang, nguồn cây hoa vẫn có trong cảnh; cảnh hoa bay ngang giữ nguyên kiểu bay ngang (Linh 29/12 Mộng Tàn Bên Mộ Cố Nhân cầu đá). QA đếm cánh trái/giữa/phải trên khung cuối.
+
+- **Commit + push mọi thay đổi skill (Linh, 2026-12-29):** mọi sửa đổi skill music-video đều đồng bộ sang repo thuylinh25/nguyethongtran (skills/music-video/SKILL.md), commit và push ngay, kiểm chứng remote.
