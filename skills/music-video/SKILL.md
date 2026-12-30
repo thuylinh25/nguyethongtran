@@ -179,4 +179,16 @@ Trước giao: lập danh sách mọi lỗi Linh đã báo trong bài + bài tr�
 - Khung cảnh quanh mộ đồng nhất mọi cảnh (Linh 29/12 Mộng Tàn Bên Mộ Cố Nhân): cùng nấm mồ/bia đá/cây hoa cạnh mộ/đồi cỏ/đường, chỉ đổi góc máy/thời điểm sáng; hoa rơi phải có cây hoa rõ ràng cạnh mộ làm nguồn cánh rơi khớp màu.
 - Hoa rơi phân bố khắp chiều ngang khung hình, thưa rõ hình cỡ role model, gió đưa ngang, nguồn cây hoa vẫn có trong cảnh; cảnh hoa bay ngang giữ nguyên kiểu bay ngang (Linh 29/12 Mộng Tàn Bên Mộ Cố Nhân cầu đá). QA đếm cánh trái/giữa/phải trên khung cuối.
 
+## Gate HD bắt buộc trước đăng (Linh, 2026-12-30: “thêm vào”)
+
+Áp cùng chuẩn HD Sciencepedia cho Nguyệt Hồng Trần và Tuệ Pháp; thiếu một mục là **fail, chặn đăng/hẹn**, sửa/encode lại rồi QA lại trên đúng file sẽ tải lên:
+
+1. **Tải lên HD trên Facebook:** kiểm chứng trực tiếp công tắc **Tải lên HD** trong cài đặt Facebook/Meta Business Suite của đúng Page trước khi đăng; chưa nhìn thấy trạng thái bật trên Page thật thì không báo “đã bật”, không coi là qua gate.
+2. **Độ phân giải native 1080p, không upscale giả:** reel/Shorts dọc 9:16 **1080×1920** full-bleed; video ngang 16:9 **1920×1080**. Cấm bản 720p, letterbox/dải mờ lấp, kéo dãn/crop-cover làm mất chi tiết.
+3. **FPS rõ ràng:** **30 hoặc 60 fps**, mặc định 30, nhất quán toàn video; fps khác/lệch spec là fail.
+4. **Encode một lần từ nguồn nét, bỏ trần nén:** cấm trần bitrate kiểu `maxrate 950k`, cấm file nén hai lần/`upload85`/`upload70`, cấm dùng preview nhẹ (<45MB để duyệt chat) làm file đăng. Mục tiêu bitrate video: ngang **6–8 Mbps**, reel **5–6 Mbps** (Facebook bản gốc **≥5 Mbps**; bản ~1,5 Mbps là fail). YouTube dùng cùng file gốc nét khi tải được; chỉ khi công cụ tải lên giới hạn dung lượng mới nén một lần sát giới hạn, vẫn phải đạt sàn bitrate của gate, không hạ xuống bản mờ.
+5. **QA đếm số trên đúng file tải lên (không đo file preview/file khác):** ffprobe ghi rõ độ phân giải, fps, codec (H.264), bitrate video, thời lượng; kèm loudness/blackdetect và xem khung thật. Báo gate kèm số đo từng mục; sai spec/dưới sàn bitrate là fail chặn đăng, không đăng trước sửa sau.
+6. **Rà bài đã hẹn trước giờ lên sóng:** mọi bài scheduled trên Facebook/YouTube phải qua gate HD trên file đã hẹn; file mờ/dưới sàn thì thay bản nét trước giờ phát, kiểm chứng không tạo trùng.
+7. **Kiểm chứng HD thật sau đăng:** sau khi public/hẹn, mở bài thật trên Facebook và YouTube kiểm chất lượng phát HD, bìa, subtitle, Related/ghim; nền tảng chỉ phát SD/mờ rõ thì báo đúng trạng thái, xử lý lại, không báo “đã nét” chỉ dựa trên file nguồn.
+
 - **Commit + push mọi thay đổi skill (Linh, 2026-12-29):** mọi sửa đổi skill music-video đều đồng bộ sang repo thuylinh25/nguyethongtran (skills/music-video/SKILL.md), commit và push ngay, kiểm chứng remote.
