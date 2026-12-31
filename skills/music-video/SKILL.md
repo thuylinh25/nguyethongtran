@@ -35,6 +35,7 @@ Chuyển động như role model explainer-video: supersample, AFFINE subpixel B
 3. Subtitle hiện đúng lúc bắt đầu hát dòng đó; karaoke sáng vàng theo từng tiếng. Đoạn ngân vocalise ("A... a...", "Ư... ư...") **không phải subtitle** — để trống intro/interlude/climax.
 4. Cắt ghép reel: nối nhạc tại phách/đoạn nghỉ bằng crossfade, không cụt chữ, không giật phách; căn lại subtitle trên timeline reel đã cắt, không chỉ trừ mốc gốc.
 5. Mốc chuyển cảnh khớp đoạn nhạc. Báo bảng kiểm tra: dòng, mốc hát thật, mốc subtitle, độ lệch sau sửa.
+6. **ASR bắt buộc kèm `initial_prompt` = lyric của đúng đoạn đang chép** (bài học Hồng Y Vấn Thiên 31/12): faster-whisper không prompt ảo giác câu "subscribe" trên nhạc/hát, không dùng được. Chép theo chunk từng đoạn với prompt là lyric đoạn đó + word timestamp, đối chiếu năng lượng giọng. **Kiểm chứng đoạn cắt/đoạn nhạc đúng lyric định gắn trước khi gắn chữ, không suy cấu trúc**: đoạn 352–381s tưởng là Final Chorus hóa ra là Pre-Chorus 2 + Chorus lặp (Final thật 406,60–434,40, Bridge thì thầm 388–404,2), gắn chữ theo suy đoán sai toàn bộ 8 dòng. Prompt cũng có thể "echo" lyric lên đoạn ngân/instrumental — đoạn ngân để trống subtitle, chỉ gắn cue khi ASR + năng lượng giọng cùng chứng minh có chữ hát thật.
 
 ## Subtitle thiết kế đã duyệt
 
