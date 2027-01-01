@@ -194,3 +194,4 @@ Trước giao: lập danh sách mọi lỗi Linh đã báo trong bài + bài tr�
 7. **Kiểm chứng HD thật sau đăng:** sau khi public/hẹn, mở bài thật trên Facebook và YouTube kiểm chất lượng phát HD, bìa, subtitle, Related/ghim; nền tảng chỉ phát SD/mờ rõ thì báo đúng trạng thái, xử lý lại, không báo “đã nét” chỉ dựa trên file nguồn.
 
 - **Commit + push mọi thay đổi skill (Linh, 2026-12-29):** mọi sửa đổi skill music-video đều đồng bộ sang repo thuylinh25/nguyethongtran (skills/music-video/SKILL.md), commit và push ngay, kiểm chứng remote.
+- **Bài học nào cũng tự động commit + push ngay, không chờ hỏi (Linh, 01/01/2027):** bất kỳ bài học nào rút ra trong lúc làm video (lỗi Linh bắt, QA fail, chuẩn mới) đều tự ghi vào skill này, đồng bộ repo thuylinh25/nguyethongtran, commit và push ngay trong cùng lượt làm việc, kiểm chứng hash trên remote rồi mới báo xong — không chờ Linh hỏi "push chưa", không để bài học chỉ nằm trong chat/memory.
