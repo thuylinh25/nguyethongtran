@@ -63,6 +63,7 @@ Cuối cả reel và video: avatar tròn kênh + chữ **Nguyệt Hồng Trần*
 ## QA gate trên file cuối (chặn giao nếu fail)
 
 - ffprobe đúng khổ/fps/thời lượng (reel <180s); loudness −14 đến −12 LUFS, true peak ≤ −1dB; blackdetect không đoạn đen.
+- **QA thời lượng audio + loudness đuôi (bài học Tam Sinh Bất Phụ 01/01/2027, Linh bắt "đoạn cuối bị mất audio?"):** ffprobe thời lượng **audio stream** phải bằng thời lượng video (±0,5s) trên mọi file gốc/Facebook/YouTube/preview, không chỉ thời lượng container; đo loudness/mean-max từng 5 giây của **30 giây cuối** so với audio nguồn. Loudnorm có thể cắt âm thầm đuôi audio (Tam Sinh: audio chỉ 308,96s trong video 337,03s, mất 28s cuối dù nhạc/hát đuôi nguồn còn rõ) — khi loudnorm phải bọc `apad` + `atrim` đúng độ dài đích và kiểm lại wav trung gian. Audio ngắn hơn video hoặc đuôi câm/bất thường so nguồn là **fail, chặn hẹn/đăng**, sửa và QA lại toàn bộ file tải lên.
 - Xem trực tiếp khung đầu/giữa/cuối mỗi cảnh + khung nhiều mốc subtitle ở kích thước xem thật: ảnh đủ không khuyết/cắt, camera mượt không rung, nhân vật không bị cắt, subtitle đúng dấu/khớp audio/không cue ngâm/không che nhân vật, outro đúng mockup.
 - Crop vùng chuông/trăng nhiều thời điểm: chuông rung thật, nền nguyên, không tua rua ma. Vùng áo cảnh nước/mưa: không gợn trên áo, áo không méo.
 - Sửa đúng lỗi Linh chỉ, giữ nguyên phần còn lại; báo trung thực điểm nào không làm sạch được. Mockup trước khi render khi đổi phong cách/outro; Linh duyệt mockup rồi mới áp.
